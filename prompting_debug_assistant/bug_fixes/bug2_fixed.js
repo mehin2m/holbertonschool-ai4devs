@@ -12,4 +12,3 @@ function averagePositive(numbers) {
 
 console.log(averagePositive([2, 4, -6, 6]));
 console.log(averagePositive([]));
-console.log(averagePositive([-1, -2]));
